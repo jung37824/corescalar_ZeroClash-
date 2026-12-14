@@ -158,7 +158,7 @@ Each evaluation package is individually generated with:
 * Stripped C99 binary (~76 KB, strictly 13 public `cs_*` symbols, zero source exposure)
 
 **How to Request:**  
-Fill out [`docs/EVALUATION_REQUEST_TEMPLATE.md`](docs/EVALUATION_REQUEST_TEMPLATE.md) and email **`contact@corescalar.com`** (or visit **[https://corescalar.com](https://corescalar.com)**).
+Fill out [`docs/EVALUATION_REQUEST_TEMPLATE.md`](docs/EVALUATION_REQUEST_TEMPLATE.md) and email **`k.jung@corescalar.com`** (or visit **[https://corescalar.com](https://corescalar.com)**).
 
 ---
 
