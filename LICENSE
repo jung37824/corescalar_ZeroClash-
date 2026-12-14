@@ -1,0 +1,21 @@
+Copyright (c) 2026 CoreScalar Inc. (주식회사 코어스칼라). All rights reserved.
+
+PROPRIETARY SOFTWARE AND DOCUMENTATION NOTICE
+
+1. Public Repository Materials:
+   The public C header (`include/corescalar_nav.h`), integration examples (`examples/`),
+   benchmark reports (`benchmarks/`), and charts (`docs/charts/`) in this repository are
+   provided solely for technical reference and evaluation planning.
+
+2. Evaluation Binaries & Commercial Licensing:
+   Compiled binary libraries (`libcorescalar_nav.so` / `corescalar_nav.dll`) are NOT
+   distributed in this public repository and are issued strictly on an individual,
+   encrypted, time- and usage-limited basis upon corporate PoC request under a separate
+   Evaluation License Agreement.
+
+3. Intellectual Property:
+   CoreScalar Swarm Navigation SDK is protected by pending patent applications and trade
+   secrets owned exclusively by CoreScalar Inc. No license to any patent, trade secret,
+   or commercial deployment right is granted by this notice.
+
+Contact: contact@corescalar.com | https://corescalar.com
